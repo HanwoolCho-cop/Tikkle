@@ -1,0 +1,4 @@
+project_id = "haru-nihongo"
+
+[functions.dispatch-quiz]
+verify_jwt = false

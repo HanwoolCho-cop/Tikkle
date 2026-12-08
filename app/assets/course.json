@@ -1,0 +1,643 @@
+{
+  "kana": [
+    {
+      "id": "kana-00",
+      "hira": "あ",
+      "kata": "ア",
+      "reading": "아",
+      "word": "あさ",
+      "meaning": "아침",
+      "loan": "アイス",
+      "loanMeaning": "아이스크림"
+    },
+    {
+      "id": "kana-01",
+      "hira": "い",
+      "kata": "イ",
+      "reading": "이",
+      "word": "いぬ",
+      "meaning": "개",
+      "loan": "インク",
+      "loanMeaning": "잉크"
+    },
+    {
+      "id": "kana-02",
+      "hira": "う",
+      "kata": "ウ",
+      "reading": "우",
+      "word": "うみ",
+      "meaning": "바다",
+      "loan": "ウクレレ",
+      "loanMeaning": "우쿨렐레"
+    },
+    {
+      "id": "kana-03",
+      "hira": "え",
+      "kata": "エ",
+      "reading": "에",
+      "word": "えき",
+      "meaning": "역",
+      "loan": "エアコン",
+      "loanMeaning": "에어컨"
+    },
+    {
+      "id": "kana-04",
+      "hira": "お",
+      "kata": "オ",
+      "reading": "오",
+      "word": "おちゃ",
+      "meaning": "차",
+      "loan": "オレンジ",
+      "loanMeaning": "오렌지"
+    },
+    {
+      "id": "kana-05",
+      "hira": "か",
+      "kata": "カ",
+      "reading": "카",
+      "word": "かさ",
+      "meaning": "우산",
+      "loan": "カメラ",
+      "loanMeaning": "카메라"
+    },
+    {
+      "id": "kana-06",
+      "hira": "き",
+      "kata": "キ",
+      "reading": "키",
+      "word": "き",
+      "meaning": "나무",
+      "loan": "キウイ",
+      "loanMeaning": "키위"
+    },
+    {
+      "id": "kana-07",
+      "hira": "く",
+      "kata": "ク",
+      "reading": "쿠",
+      "word": "くつ",
+      "meaning": "신발",
+      "loan": "クッキー",
+      "loanMeaning": "쿠키"
+    },
+    {
+      "id": "kana-08",
+      "hira": "け",
+      "kata": "ケ",
+      "reading": "케",
+      "word": "けむり",
+      "meaning": "연기",
+      "loan": "ケーキ",
+      "loanMeaning": "케이크"
+    },
+    {
+      "id": "kana-09",
+      "hira": "こ",
+      "kata": "コ",
+      "reading": "코",
+      "word": "こえ",
+      "meaning": "목소리",
+      "loan": "コーヒー",
+      "loanMeaning": "커피"
+    },
+    {
+      "id": "kana-10",
+      "hira": "さ",
+      "kata": "サ",
+      "reading": "사",
+      "word": "さかな",
+      "meaning": "물고기",
+      "loan": "サラダ",
+      "loanMeaning": "샐러드"
+    },
+    {
+      "id": "kana-11",
+      "hira": "し",
+      "kata": "シ",
+      "reading": "시",
+      "word": "しお",
+      "meaning": "소금",
+      "loan": "シャツ",
+      "loanMeaning": "셔츠"
+    },
+    {
+      "id": "kana-12",
+      "hira": "す",
+      "kata": "ス",
+      "reading": "스",
+      "word": "すし",
+      "meaning": "초밥",
+      "loan": "スープ",
+      "loanMeaning": "수프"
+    },
+    {
+      "id": "kana-13",
+      "hira": "せ",
+      "kata": "セ",
+      "reading": "세",
+      "word": "せかい",
+      "meaning": "세계",
+      "loan": "セーター",
+      "loanMeaning": "스웨터"
+    },
+    {
+      "id": "kana-14",
+      "hira": "そ",
+      "kata": "ソ",
+      "reading": "소",
+      "word": "そら",
+      "meaning": "하늘",
+      "loan": "ソファ",
+      "loanMeaning": "소파"
+    },
+    {
+      "id": "kana-15",
+      "hira": "た",
+      "kata": "タ",
+      "reading": "타",
+      "word": "たまご",
+      "meaning": "달걀",
+      "loan": "タクシー",
+      "loanMeaning": "택시"
+    },
+    {
+      "id": "kana-16",
+      "hira": "ち",
+      "kata": "チ",
+      "reading": "치",
+      "word": "ちず",
+      "meaning": "지도",
+      "loan": "チーズ",
+      "loanMeaning": "치즈"
+    },
+    {
+      "id": "kana-17",
+      "hira": "つ",
+      "kata": "ツ",
+      "reading": "츠",
+      "word": "つき",
+      "meaning": "달",
+      "loan": "ツアー",
+      "loanMeaning": "투어"
+    },
+    {
+      "id": "kana-18",
+      "hira": "て",
+      "kata": "テ",
+      "reading": "테",
+      "word": "て",
+      "meaning": "손",
+      "loan": "テーブル",
+      "loanMeaning": "테이블"
+    },
+    {
+      "id": "kana-19",
+      "hira": "と",
+      "kata": "ト",
+      "reading": "토",
+      "word": "とり",
+      "meaning": "새",
+      "loan": "トマト",
+      "loanMeaning": "토마토"
+    },
+    {
+      "id": "kana-20",
+      "hira": "な",
+      "kata": "ナ",
+      "reading": "나",
+      "word": "なつ",
+      "meaning": "여름",
+      "loan": "ナイフ",
+      "loanMeaning": "나이프"
+    },
+    {
+      "id": "kana-21",
+      "hira": "に",
+      "kata": "ニ",
+      "reading": "니",
+      "word": "にく",
+      "meaning": "고기",
+      "loan": "ニュース",
+      "loanMeaning": "뉴스"
+    },
+    {
+      "id": "kana-22",
+      "hira": "ぬ",
+      "kata": "ヌ",
+      "reading": "누",
+      "word": "ぬの",
+      "meaning": "천",
+      "loan": "ヌードル",
+      "loanMeaning": "면"
+    },
+    {
+      "id": "kana-23",
+      "hira": "ね",
+      "kata": "ネ",
+      "reading": "네",
+      "word": "ねこ",
+      "meaning": "고양이",
+      "loan": "ネクタイ",
+      "loanMeaning": "넥타이"
+    },
+    {
+      "id": "kana-24",
+      "hira": "の",
+      "kata": "ノ",
+      "reading": "노",
+      "word": "のり",
+      "meaning": "김",
+      "loan": "ノート",
+      "loanMeaning": "노트"
+    },
+    {
+      "id": "kana-25",
+      "hira": "は",
+      "kata": "ハ",
+      "reading": "하",
+      "word": "はな",
+      "meaning": "꽃",
+      "loan": "ハム",
+      "loanMeaning": "햄"
+    },
+    {
+      "id": "kana-26",
+      "hira": "ひ",
+      "kata": "ヒ",
+      "reading": "히",
+      "word": "ひる",
+      "meaning": "낮",
+      "loan": "ヒント",
+      "loanMeaning": "힌트"
+    },
+    {
+      "id": "kana-27",
+      "hira": "ふ",
+      "kata": "フ",
+      "reading": "후",
+      "word": "ふね",
+      "meaning": "배",
+      "loan": "フルーツ",
+      "loanMeaning": "과일"
+    },
+    {
+      "id": "kana-28",
+      "hira": "へ",
+      "kata": "ヘ",
+      "reading": "헤",
+      "word": "へや",
+      "meaning": "방",
+      "loan": "ヘルメット",
+      "loanMeaning": "헬멧"
+    },
+    {
+      "id": "kana-29",
+      "hira": "ほ",
+      "kata": "ホ",
+      "reading": "호",
+      "word": "ほし",
+      "meaning": "별",
+      "loan": "ホテル",
+      "loanMeaning": "호텔"
+    },
+    {
+      "id": "kana-30",
+      "hira": "ま",
+      "kata": "マ",
+      "reading": "마",
+      "word": "まど",
+      "meaning": "창문",
+      "loan": "マスク",
+      "loanMeaning": "마스크"
+    },
+    {
+      "id": "kana-31",
+      "hira": "み",
+      "kata": "ミ",
+      "reading": "미",
+      "word": "みず",
+      "meaning": "물",
+      "loan": "ミルク",
+      "loanMeaning": "우유"
+    },
+    {
+      "id": "kana-32",
+      "hira": "む",
+      "kata": "ム",
+      "reading": "무",
+      "word": "むし",
+      "meaning": "벌레",
+      "loan": "ムース",
+      "loanMeaning": "무스"
+    },
+    {
+      "id": "kana-33",
+      "hira": "め",
+      "kata": "メ",
+      "reading": "메",
+      "word": "め",
+      "meaning": "눈",
+      "loan": "メニュー",
+      "loanMeaning": "메뉴"
+    },
+    {
+      "id": "kana-34",
+      "hira": "も",
+      "kata": "モ",
+      "reading": "모",
+      "word": "もも",
+      "meaning": "복숭아",
+      "loan": "モデル",
+      "loanMeaning": "모델"
+    },
+    {
+      "id": "kana-35",
+      "hira": "や",
+      "kata": "ヤ",
+      "reading": "야",
+      "word": "やま",
+      "meaning": "산",
+      "loan": "ヤギ",
+      "loanMeaning": "염소"
+    },
+    {
+      "id": "kana-36",
+      "hira": "ゆ",
+      "kata": "ユ",
+      "reading": "유",
+      "word": "ゆき",
+      "meaning": "눈",
+      "loan": "ユニフォーム",
+      "loanMeaning": "유니폼"
+    },
+    {
+      "id": "kana-37",
+      "hira": "よ",
+      "kata": "ヨ",
+      "reading": "요",
+      "word": "よる",
+      "meaning": "밤",
+      "loan": "ヨーグルト",
+      "loanMeaning": "요거트"
+    },
+    {
+      "id": "kana-38",
+      "hira": "ら",
+      "kata": "ラ",
+      "reading": "라",
+      "word": "らいねん",
+      "meaning": "내년",
+      "loan": "ラーメン",
+      "loanMeaning": "라멘"
+    },
+    {
+      "id": "kana-39",
+      "hira": "り",
+      "kata": "リ",
+      "reading": "리",
+      "word": "りんご",
+      "meaning": "사과",
+      "loan": "リボン",
+      "loanMeaning": "리본"
+    },
+    {
+      "id": "kana-40",
+      "hira": "る",
+      "kata": "ル",
+      "reading": "루",
+      "word": "るす",
+      "meaning": "부재",
+      "loan": "ルール",
+      "loanMeaning": "규칙"
+    },
+    {
+      "id": "kana-41",
+      "hira": "れ",
+      "kata": "レ",
+      "reading": "레",
+      "word": "れきし",
+      "meaning": "역사",
+      "loan": "レモン",
+      "loanMeaning": "레몬"
+    },
+    {
+      "id": "kana-42",
+      "hira": "ろ",
+      "kata": "ロ",
+      "reading": "로",
+      "word": "ろく",
+      "meaning": "육",
+      "loan": "ロボット",
+      "loanMeaning": "로봇"
+    },
+    {
+      "id": "kana-43",
+      "hira": "わ",
+      "kata": "ワ",
+      "reading": "와",
+      "word": "わに",
+      "meaning": "악어",
+      "loan": "ワイン",
+      "loanMeaning": "와인"
+    },
+    {
+      "id": "kana-44",
+      "hira": "を",
+      "kata": "ヲ",
+      "reading": "오",
+      "word": "みずをのむ",
+      "meaning": "물을 마시다",
+      "loan": "ヲタク",
+      "loanMeaning": "오타쿠"
+    },
+    {
+      "id": "kana-45",
+      "hira": "ん",
+      "kata": "ン",
+      "reading": "ㄴ계열",
+      "word": "ほん",
+      "meaning": "책",
+      "loan": "パン",
+      "loanMeaning": "빵"
+    }
+  ],
+  "phrases": {
+    "morning": {
+      "text": "おはようございます",
+      "meaning": "안녕하세요 (아침)",
+      "situation": "아침에 처음 만난 사람에게 정중하게 인사해 보세요."
+    },
+    "daytime": {
+      "text": "こんにちは",
+      "meaning": "안녕하세요 (낮)",
+      "situation": "낮에 이웃을 만나 인사해 보세요."
+    },
+    "night": {
+      "text": "こんばんは",
+      "meaning": "안녕하세요 (저녁)",
+      "situation": "저녁에 처음 만난 이웃에게 인사해 보세요."
+    },
+    "thanks": {
+      "text": "ありがとうございます",
+      "meaning": "감사합니다",
+      "situation": "길을 알려준 사람에게 감사 인사를 해보세요."
+    },
+    "sorry": {
+      "text": "すみません",
+      "meaning": "실례합니다 / 죄송합니다",
+      "situation": "지나가는 사람에게 정중하게 말을 걸어 보세요."
+    },
+    "again": {
+      "text": "もういちど、おねがいします",
+      "meaning": "한 번 더 부탁합니다",
+      "situation": "상대의 말을 잘 못 들었어요. 한 번 더 말해 달라고 해보세요."
+    },
+    "bye": {
+      "text": "じゃあ、また",
+      "meaning": "그럼 또 봐요",
+      "situation": "친구와 헤어지며 다음에 보자고 인사해 보세요."
+    }
+  },
+  "lessons": [
+    {
+      "id": "day-01",
+      "title": "첫 번째 인사",
+      "goal": "아침에 처음 만난 사람에게 인사해요.",
+      "letters": [
+        "kana-00",
+        "kana-01",
+        "kana-02",
+        "kana-03",
+        "kana-04"
+      ],
+      "target": "morning",
+      "listening": "daytime",
+      "listeningAnswer": "낮 인사",
+      "listeningChoices": [
+        "아침 인사",
+        "저녁 인사",
+        "낮 인사"
+      ]
+    },
+    {
+      "id": "day-02",
+      "title": "낮에 만났을 때",
+      "goal": "낮에 만난 사람에게 인사해요.",
+      "letters": [
+        "kana-05",
+        "kana-06",
+        "kana-07",
+        "kana-08",
+        "kana-09"
+      ],
+      "target": "daytime",
+      "listening": "morning",
+      "listeningAnswer": "아침 인사",
+      "listeningChoices": [
+        "낮 인사",
+        "아침 인사",
+        "저녁 인사"
+      ]
+    },
+    {
+      "id": "day-03",
+      "title": "저녁 인사",
+      "goal": "밤에 만난 사람에게 인사해요.",
+      "letters": [
+        "kana-10",
+        "kana-11",
+        "kana-12",
+        "kana-13",
+        "kana-14"
+      ],
+      "target": "night",
+      "listening": "night",
+      "listeningAnswer": "저녁 인사",
+      "listeningChoices": [
+        "저녁 인사",
+        "낮 인사",
+        "아침 인사"
+      ]
+    },
+    {
+      "id": "day-04",
+      "title": "마음을 전하는 인사",
+      "goal": "도움을 받으면 고맙다고 말해요.",
+      "letters": [
+        "kana-15",
+        "kana-16",
+        "kana-17",
+        "kana-18",
+        "kana-19"
+      ],
+      "target": "thanks",
+      "listening": "thanks",
+      "listeningAnswer": "감사합니다",
+      "listeningChoices": [
+        "또 봐요",
+        "실례합니다",
+        "감사합니다"
+      ]
+    },
+    {
+      "id": "day-05",
+      "title": "정중하게 말 걸기",
+      "goal": "실례한다고 말하며 대화를 시작해요.",
+      "letters": [
+        "kana-20",
+        "kana-21",
+        "kana-22",
+        "kana-23",
+        "kana-24"
+      ],
+      "target": "sorry",
+      "listening": "sorry",
+      "listeningAnswer": "실례합니다",
+      "listeningChoices": [
+        "또 봐요",
+        "실례합니다",
+        "감사합니다"
+      ]
+    },
+    {
+      "id": "day-06",
+      "title": "처음 만난 사람과 대화",
+      "goal": "잘 못 들었을 때 다시 부탁해요.",
+      "letters": [
+        "kana-00",
+        "kana-01",
+        "kana-02",
+        "kana-03",
+        "kana-04"
+      ],
+      "target": "again",
+      "listening": "again",
+      "listeningAnswer": "한 번 더 부탁합니다",
+      "listeningChoices": [
+        "한 번 더 부탁합니다",
+        "감사합니다",
+        "좋은 아침입니다"
+      ]
+    },
+    {
+      "id": "day-07",
+      "title": "한 주의 인사 복습",
+      "goal": "시간과 상황에 맞는 인사로 마무리해요.",
+      "letters": [
+        "kana-10",
+        "kana-11",
+        "kana-12",
+        "kana-13",
+        "kana-14"
+      ],
+      "target": "bye",
+      "listening": "night",
+      "listeningAnswer": "저녁 인사",
+      "listeningChoices": [
+        "아침 인사",
+        "낮 인사",
+        "저녁 인사"
+      ]
+    }
+  ]
+}
